@@ -1,6 +1,6 @@
 # Hi there, I'm Faris 👋
 
-I'm an aspiring developer focused on building clean, user-centric experiences.
+I'm an aspiring developer focused on building clean, free, user-centric experiences.
 
 ### 📱 What I'm working on
 - 🛠 Currently developing some apps for mobile and a few websites.
